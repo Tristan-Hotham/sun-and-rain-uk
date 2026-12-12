@@ -4,7 +4,7 @@ Every 1 km square of the United Kingdom placed by its sunshine and its rainfall 
 
 **Interactive version:** https://tristan-hotham.github.io/sun-and-rain-uk/
 
-**Paper and archived release:** https://doi.org/10.5281/zenodo.23732582
+**Paper and archived release:** https://doi.org/10.5281/zenodo.23732581
 
 A data study by Dr Tristan Hotham (Independent researcher, ORCID 0000-0003-4931-9349).
 
@@ -87,6 +87,6 @@ The data files are released under the Open Government Licence v3 (see `LICENSE`)
 
 ## Citation
 
-Hotham, T. (2026) Sun and Rain: The United Kingdom's Sunshine Against Its Rainfall at 1 km, 1961 to 2020. Zenodo. https://doi.org/10.5281/zenodo.23732582
+Hotham, T. (2026) Sun and Rain: The United Kingdom's Sunshine Against Its Rainfall at 1 km, 1961 to 2020. Zenodo. https://doi.org/10.5281/zenodo.23732581
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.

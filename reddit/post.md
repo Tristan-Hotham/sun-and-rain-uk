@@ -18,4 +18,4 @@ Tools: Python (h5py, NumPy, SciPy, pandas, pyproj, matplotlib).
 
 Interactive: https://tristan-hotham.github.io/sun-and-rain-uk/
 Blog post: https://blog.tristanhotham.com/2026/10/28/sun-and-rain-uk/
-Paper: https://doi.org/10.5281/zenodo.23732582
+Paper: https://doi.org/10.5281/zenodo.23732581
